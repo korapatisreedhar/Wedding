@@ -6,8 +6,10 @@ Node + Express + SQLite (RSVP database and /admin page).
 ## 1. Change details
 Edit `src/data/wedding.js` (names, dates, venue, phone, map links, photo names). Nothing else needs editing.
 
-## 2. Add media
-Put tirumala.jpg, tirumala-song.mp3 and photo1-4.jpg in `public/assets/` (see README.txt there).
+## 2. Music and media
+The invitation uses the official Spotify embed configured in `src/data/wedding.js`; no MP3 is stored in this repository. Visitors may need to press Play or sign in to Spotify, depending on their browser and account.
+
+Put `photo1.jpg` through `photo4.jpg` in `public/assets/` to populate the gallery. Use images you own or have permission to publish.
 
 ## 3. Build and run
     npm install
@@ -27,4 +29,3 @@ B) Static hosting only (no Node): upload the contents of `dist/` to public_html.
 
 ## 5. Always change ADMIN_KEY
 The default key is only for testing.
-"# Wedding" 

@@ -1,0 +1,16 @@
+node_modules/
+.node20/
+.snapshots/
+dist/
+coverage/
+.vite/
+
+.env
+.env.*
+!.env.example
+
+server/data/*.db*
+public/assets/*.mp3
+
+.DS_Store
+Thumbs.db
