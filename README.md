@@ -27,3 +27,4 @@ B) Static hosting only (no Node): upload the contents of `dist/` to public_html.
 
 ## 5. Always change ADMIN_KEY
 The default key is only for testing.
+"# Wedding" 
